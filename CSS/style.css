@@ -4,12 +4,12 @@
 body{
     background-color: #000000;
     font-family: 'pixelifySans';
-    color:lightblue;
+    color:#00FFFF;
 }
 
 p {
     font-size: 15px;
-    color:darkmagenta;
+    color:#FF00FF;
 text-align:left;
 }
 .blueParagraph {

@@ -21,15 +21,15 @@ text-align:left;
 li {
     font-size: 15px;
     text-align:left;
-    color:yellow;
+    color:lightyellow;
 }
 
-p1 {color:yellow;
+p1 {color:lightyellow;
 }
 
 
 
-a{color:yellow;
+a{color:lightyellow;
 }
 
 @font-face {

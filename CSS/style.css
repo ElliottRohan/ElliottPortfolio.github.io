@@ -4,12 +4,12 @@
 body{
     background-color: #00004c;
     font-family: 'pixelifySans';
-    color:#00FFFF;
+    color:#e60000;
 }
 
 p {
     font-size: 15px;
-    color:#FF00FF;
+    color:#ffe066;
 text-align:left;
 }
 .blueParagraph {
@@ -21,15 +21,15 @@ text-align:left;
 li {
     font-size: 15px;
     text-align:left;
-    color:hotpink;
+    color:paleyellow;
 }
 
-p1 {color:hotpink;
+p1 {color:paleyellow;
 }
 
 
 
-a{color:hotpink;
+a{color:paleyellow;
 }
 
 @font-face {

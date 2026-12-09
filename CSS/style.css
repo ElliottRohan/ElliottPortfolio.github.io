@@ -2,9 +2,9 @@
 
 
 body{
-    background-color: #e5ffff;
+    background-color: #000000;
     font-family: 'pixelifySans';
-    color:#e60000;
+    color:#ff0000;
 }
 
 p {
@@ -21,15 +21,15 @@ text-align:left;
 li {
     font-size: 15px;
     text-align:left;
-    color:paleyellow;
+    color:yellow;
 }
 
-p1 {color:paleyellow;
+p1 {color:yellow;
 }
 
 
 
-a{color:paleyellow;
+a{color:yellow;
 }
 
 @font-face {

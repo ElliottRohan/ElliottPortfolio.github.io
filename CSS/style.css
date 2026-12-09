@@ -21,15 +21,15 @@ text-align:left;
 li {
     font-size: 15px;
     text-align:left;
-    color:darkmagenta;
+    color:pink;
 }
 
-p1 {color:darkmagenta;
+p1 {color:pink;
 }
 
 
 
-a{color:darkmagenta;
+a{color:pink;
 }
 
 @font-face {
